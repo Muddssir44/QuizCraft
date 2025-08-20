@@ -41,7 +41,7 @@ QuizCraft AI is a cutting-edge educational platform that uses artificial intelli
 - Track your progress and see how you're improving
 - End when you're ready and review your complete performance
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 ### **Backend (Python/FastAPI)**
 - **FastAPI**: Modern, fast web framework for building APIs
@@ -207,7 +207,7 @@ QuizCraft-AI/
 - **Progress Indicators**: Clear visual feedback on test progress
 - **Error Handling**: Graceful error handling with helpful messages
 
-## 🚧 Development Status
+##  Development Status
 
 This project is actively developed and includes:
 -  **Core Functionality**: Document upload, AI question generation, adaptive testing
